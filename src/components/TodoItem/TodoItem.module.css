@@ -1,0 +1,66 @@
+.item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 0.75rem;
+  gap: 1rem;
+  transition: all 0.2s;
+}
+
+.item:hover {
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+
+.checkBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.checkedIcon {
+  width: 20px;
+  height: 20px;
+  background: var(--primary);
+  color: white;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.squareIcon {
+  color: var(--border);
+}
+
+.title {
+  flex: 1;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.completed .title {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.deleteBtn {
+  color: var(--text-muted);
+  padding: 0.5rem;
+  border-radius: 6px;
+  opacity: 0;
+  transition: all 0.2s;
+}
+
+.item:hover .deleteBtn {
+  opacity: 1;
+}
+
+.deleteBtn:hover {
+  color: #ef4444;
+  background: #fef2f2;
+}
